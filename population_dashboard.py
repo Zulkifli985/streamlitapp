@@ -29,7 +29,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-DATA_FILE = Path(__file__).parent.parent / "data" / "us-population-2010-2019-reshaped.csv"
+DATA_FILE = Path(__file__).parent / "data" / "us-population-2010-2019-reshaped.csv"
 MIGRATION_THRESHOLD = 50_000
 
 # Each theme is (Plotly continuous colour scale, Altair/Vega colour scheme, donut colours).
